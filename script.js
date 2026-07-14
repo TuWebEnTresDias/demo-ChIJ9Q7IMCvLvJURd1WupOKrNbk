@@ -68,6 +68,17 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
+    // Filter menu items by default active tab on page load
+    const activeTab = document.querySelector('.menu-tab.active');
+    if (activeTab) {
+        const defaultCategory = activeTab.dataset.category;
+        menuItems.forEach(item => {
+            if (item.dataset.category !== defaultCategory) {
+                item.classList.add('hidden');
+            }
+        });
+    }
+
     // Intersection Observer for animations
     const observerOptions = {
         root: null,
