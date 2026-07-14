@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIRRUKEN — Comida Chilena Auténtica en Almagro, Buenos Aires</title>
+    <meta name="description" content="PIRRUKEN: completos, empanadas y sopaipillas chilenas auténticas en Guardia Vieja 3700, Almagro, Buenos Aires. Sabor chileno, ambiente barrial, la mejor vibra.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════ HEADER ═══════════════════════ -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <a href="#hero" class="header__logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5YN11gQA3hjT8ENLJQQbjDpgxH7KMtztjZrjfIvkMFVzud6Hx3zyrPg&s=10" alt="Pirruken Logo" class="header__logo-img">
+                <span class="header__logo-text">PIRRUKEN</span>
+            </a>
+            <nav class="header__nav" id="mainNav">
+                <a href="#menu" class="header__nav-link">Menú</a>
+                <a href="#galeria" class="header__nav-link">Galería</a>
+                <a href="#opiniones" class="header__nav-link">Opiniones</a>
+                <a href="#historia" class="header__nav-link">Historia</a>
+                <a href="#contacto" class="header__nav-link header__nav-link--cta">Escribinos</a>
+            </nav>
+            <button class="header__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════ MOBILE MENU ═══════════════════════ -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav class="mobile-menu__nav">
+            <a href="#menu" class="mobile-menu__link">Menú</a>
+            <a href="#galeria" class="mobile-menu__link">Galería</a>
+            <a href="#opiniones" class="mobile-menu__link">Opiniones</a>
+            <a href="#historia" class="mobile-menu__link">Historia</a>
+            <a href="#contacto" class="mobile-menu__link">Contacto</a>
+            <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20%C2%BFQu%C3%A9%20tienen%20disponible%3F" class="mobile-menu__cta" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+        </nav>
+    </div>
+
+    <main>
+
+        <!-- ═══════════════════════ HERO ═══════════════════════ -->
+        <section class="hero" id="hero">
+            <div class="hero__bg">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl65eFVfhj-1IPbGhqGaK_fHAFJPGjpUezXENCsahPGIPiQXD8Rl5jvnSE8fGcmLuCbOcVK1JekP9yFA2onu_M4cYP3gW0zSaUyv9s_90WBaqlnbdZca4hzx1PgPx4WGWdxfRUd=s1360-w1360-h1020" alt="Pirruken bar en Almagro" class="hero__bg-img" fetchpriority="high">
+            </div>
+            <div class="hero__overlay"></div>
+            <div class="hero__content">
+                <p class="hero__tag anim-fade-up">Guardia Vieja 3700 · Almagro, Buenos Aires</p>
+                <h1 class="hero__title anim-fade-up">Chile tiene<br>nueva dirección</h1>
+                <p class="hero__subtitle anim-fade-up">Completos auténticos, empanadas que no probaste en ningún otro lado, sopaipillas con pebre casero y la vibra de un bar que se siente como casa.</p>
+                <div class="hero__ctas anim-fade-up">
+                    <a href="#menu" class="btn btn--primary">Ver el menú</a>
+                    <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20%C2%BFQu%C3%A9%20tienen%20disponible%3F" class="btn btn--outline" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <span>Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ DIFERENCIALES ═══════════════════════ -->
+        <section class="diff" id="diferenciales">
+            <div class="container">
+                <div class="diff__grid">
+                    <div class="diff__item anim-fade-up">
+                        <div class="diff__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4C16 4 12 6 10 10C8 14 8 20 10 24C12 28 16 30 20 36C24 30 28 28 30 24C32 20 32 14 30 10C28 6 24 4 20 4Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M15 18L19 22L26 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="diff__title">Sabor que no se copia</h3>
+                        <p class="diff__text">Recetas chilenas de verdad, con ingredientes fieles a la tradición y preparación artesanal. Cada completo, cada empanada, tiene historia.</p>
+                    </div>
+                    <div class="diff__item anim-fade-up" style="animation-delay: 0.1s">
+                        <div class="diff__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M20 20L36 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M20 20V36" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M20 20L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="diff__title">Tu bar de confianza</h3>
+                        <p class="diff__text">Sin pretensiones, sin reserva. Vení con ganas de pasarla bien y sentite como en casa. La puerta siempre está abierta y la cerveza, fría.</p>
+                    </div>
+                    <div class="diff__item anim-fade-up" style="animation-delay: 0.2s">
+                        <div class="diff__icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="14" width="28" height="20" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M14 14V10C14 7 16 4 20 4C24 4 26 7 26 10V14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="20" cy="24" r="3" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M20 27V30" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="diff__title">Más que comida</h3>
+                        <p class="diff__text">Productos de despensa chilena, dulces y chocolates que te hacen sentir más cerca de casa. Y las promos y descuentos en efectivo siempre están activos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ MENÚ ═══════════════════════ -->
+        <section class="menu" id="menu">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">El menú</span>
+                    <h2 class="section-title">Lo que vas a<br>querer pedir</h2>
+                </div>
+
+                <div class="menu__tabs anim-fade-up" id="menuTabs">
+                    <button class="menu__tab" data-tab="completos">Completos</button>
+                    <button class="menu__tab" data-tab="sandwichs">Sandwichs</button>
+                    <button class="menu__tab" data-tab="empanadas">Empanadas</button>
+                    <button class="menu__tab" data-tab="compartir">Para Compartir</button>
+                </div>
+
+                <!-- COMPLETOS -->
+                <div class="menu__panel active" data-panel="completos">
+                    <div class="menu__grid">
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Completo</h4>
+                                <span class="menu__card-price">$9.400</span>
+                            </div>
+                            <p class="menu__card-desc">Salchicha alemana o falafel con tomate, chucrut, salsa americana y mayonesa. Pan vegano. <em>El clásico que define la casa.</em></p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Italiano</h4>
+                                <span class="menu__card-price">$9.600</span>
+                            </div>
+                            <p class="menu__card-desc">Salchicha alemana o falafel con tomate, palta y mayonesa. Pan vegano. Fresco, contundente y puro sabor.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Brasileño</h4>
+                                <span class="menu__card-price">$10.600</span>
+                            </div>
+                            <p class="menu__card-desc">Salchicha alemana o falafel con palta, queso y mayonesa. Para los que van por lo cremoso.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Dinámico</h4>
+                                <span class="menu__card-price">$10.600</span>
+                            </div>
+                            <p class="menu__card-desc">Salchicha alemana o falafel con tomate, palta, americana, chucrut y mayonesa. El que va con todo.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Napolitano</h4>
+                                <span class="menu__card-price">$9.000</span>
+                            </div>
+                            <p class="menu__card-desc">Tomate, aceitunas y queso. Para los que quieren un completo diferente pero igual de satisfactorio.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SANDWICHS -->
+                <div class="menu__panel" data-panel="sandwichs">
+                    <div class="menu__grid">
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Luco</h4>
+                                <span class="menu__card-price">$18.700</span>
+                            </div>
+                            <p class="menu__card-desc">Queso cremoso derretido entre pan. Simple, perfecto, adictivo. El sandwich que los chilenos aman.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Sandwich Italiano</h4>
+                                <span class="menu__card-price">$22.500</span>
+                            </div>
+                            <p class="menu__card-desc">Tomate, palta, mayonesa y carne. El clásico chileno que nunca falla, en su versión sandwich.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Sandwich Ranchero</h4>
+                                <span class="menu__card-price">$22.500</span>
+                            </div>
+                            <p class="menu__card-desc">Cheddar, cebolla caramelizada, huevo frito y salsa blanca. Para los que van con todo sin pedir permiso.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Chacarero</h4>
+                                <span class="menu__card-price">$22.500</span>
+                            </div>
+                            <p class="menu__card-desc">Chaucha, tomate, mayonesa y ají. Fresco, vibrante y con personalidad. Como un sandwich que tiene cosas que contar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EMPANADAS -->
+                <div class="menu__panel" data-panel="empanadas">
+                    <div class="menu__grid">
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Empanada de Queso</h4>
+                                <span class="menu__card-price">$5.600</span>
+                            </div>
+                            <p class="menu__card-desc">Queso fundido caliente. Simple y perfecta. Pedila bien caliente.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Napolitana</h4>
+                                <span class="menu__card-price">$6.800</span>
+                            </div>
+                            <p class="menu__card-desc">Tomate, queso y aceituna. La favorita de siempre, con ese toque que la hace especial.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Empanada Pino</h4>
+                                <span class="menu__card-price">$8.500</span>
+                            </div>
+                            <p class="menu__card-desc">Carne a cuchillo, huevo y aceituna. La empanada chilena por excelencia. Si no probaste una, esta es la hora.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Empanada Mechada</h4>
+                                <span class="menu__card-price">$8.500</span>
+                            </div>
+                            <p class="menu__card-desc">Carne desmechada y queso. Casi una bomba de sabor envuelta en masa.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Empanada Camarón y Queso</h4>
+                                <span class="menu__card-price">$9.600</span>
+                            </div>
+                            <p class="menu__card-desc">Camarones y queso fundido. La que te sorprende y te deja con ganas de pedir otra.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PARA COMPARTIR -->
+                <div class="menu__panel" data-panel="compartir">
+                    <div class="menu__grid">
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Sopaipillas con Pebre</h4>
+                                <span class="menu__card-price">$8.000</span>
+                            </div>
+                            <p class="menu__card-desc">Torta fritas de calabaza con pebre casero. 3 unidades de pura nostalgia chilena.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Sopaipillas con Guacamole</h4>
+                                <span class="menu__card-price">$9.600</span>
+                            </div>
+                            <p class="menu__card-desc">3 torta fritas con guacamole cremoso. La combinación que no sabías que necesitabas.</p>
+                        </div>
+                        <div class="menu__card anim-fade-up">
+                            <div class="menu__card-header">
+                                <h4 class="menu__card-name">Empanada de Sopaipilla</h4>
+                                <span class="menu__card-price">$10.600</span>
+                            </div>
+                            <p class="menu__card-desc">Empanadas rellenas de pebre y queso, con masa de sopaipilla. 3 unidades de felicidad pura.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu__cta anim-fade-up">
+                    <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido.%20%C2%BFQu%C3%A9%20me%20recomiendan%3F" class="btn btn--primary btn--lg" target="_blank" rel="noopener">Hacer mi pedido por WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ PRODUCTO ESTRELLA ═══════════════════════ -->
+        <section class="star" id="estrella">
+            <div class="star__bg">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEAn1Ykaeb18PTrvKdjbTrXC3o6yEEpZZUMIyG1RNVWt96O9Aa01XZ8Y2b7YkzBczkTCPd7KhT6qilpga3fN0MqZZSZOiBxjrpk42vg35CqlCZ12ZBVguj1sXL1W5PB7Bh628g=s1360-w1360-h1020" alt="El Completo de Pirruken" class="star__bg-img" loading="lazy">
+            </div>
+            <div class="star__overlay"></div>
+            <div class="star__content">
+                <span class="section-tag anim-fade-up">La especialidad de la casa</span>
+                <h2 class="star__title anim-fade-up">El Completo,<br>nuestra bandera</h2>
+                <p class="star__text anim-fade-up">En Chile, el completo es mucho más que un hot dog: es una institución. Salchicha alemana de calidad, pan vegano artesanal, y los toppings que lo hacen inolvidable. Acá lo armamos como se tiene que armarse — con respeto por la tradición y con la onda que solo un bar de Almagro puede tener.</p>
+                <div class="star__varieties anim-fade-up">
+                    <div class="star__variety">
+                        <span class="star__variety-name">Completo Clásico</span>
+                        <span class="star__variety-desc">Tomate, chucrut, americana y mayo</span>
+                    </div>
+                    <div class="star__variety">
+                        <span class="star__variety-name">Italiano</span>
+                        <span class="star__variety-desc">Tomate, palta y mayonesa</span>
+                    </div>
+                    <div class="star__variety">
+                        <span class="star__variety-name">Brasileño</span>
+                        <span class="star__variety-desc">Palta, queso y mayonesa</span>
+                    </div>
+                    <div class="star__variety">
+                        <span class="star__variety-name">Dinámico</span>
+                        <span class="star__variety-desc">Todo junto, sin límites</span>
+                    </div>
+                    <div class="star__variety">
+                        <span class="star__variety-name">Napolitano</span>
+                        <span class="star__variety-desc">Tomate, aceitunas y queso</span>
+                    </div>
+                </div>
+                <div class="star__price anim-fade-up">
+                    <span class="star__price-label">Desde</span>
+                    <span class="star__price-amount">$9.000</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ CÓMO FUNCIONA ═══════════════════════ -->
+        <section class="process" id="proceso">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">El proceso</span>
+                    <h2 class="section-title">Así te lo armamos</h2>
+                </div>
+                <div class="process__grid">
+                    <div class="process__step anim-fade-up">
+                        <div class="process__number">01</div>
+                        <div class="process__line"></div>
+                        <h4 class="process__title">Elegí del menú</h4>
+                        <p class="process__text">Completos, sandwiches, empanadas, sopaipillas... todo hecho con recetas chilenas y amor barrial.</p>
+                    </div>
+                    <div class="process__step anim-fade-up" style="animation-delay: 0.1s">
+                        <div class="process__number">02</div>
+                        <div class="process__line"></div>
+                        <h4 class="process__title">Pedí como quieras</h4>
+                        <p class="process__text">Por WhatsApp para retirar, o vení al local y elegí tu mesa en la vereda. Sin vueltas, sin formularios.</p>
+                    </div>
+                    <div class="process__step anim-fade-up" style="animation-delay: 0.2s">
+                        <div class="process__number">03</div>
+                        <div class="process__line"></div>
+                        <h4 class="process__title">Preparamos con cariño</h4>
+                        <p class="process__text">Cocinamos cuando pedís. Nada de comida guardada. Todo fresco, todo caliente, todo como tiene que ser.</p>
+                    </div>
+                    <div class="process__step anim-fade-up" style="animation-delay: 0.3s">
+                        <div class="process__number">04</div>
+                        <h4 class="process__title">Disfrutá</h4>
+                        <p class="process__text">Comé en la vereda con una birra fría, o llevalo para casa. El efectivo tiene descuento. Siempre.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ GALERÍA ═══════════════════════ -->
+        <section class="gallery" id="galeria">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">La experiencia</span>
+                    <h2 class="section-title">Así se vive<br>PIRRUKEN</h2>
+                </div>
+            </div>
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--wide anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0AZq1ZJZxkYHcDPmRG3vG6Lq9EQXRAFlxDUrxVTPtfZlgUzglZSfqb-aEBlCfmfBzuA0okoVVj0AXPJYJPYCib2M5GMJ142EBuQppREp4e397bpnBZT30L-598SqnhR1E2rB5kA=s1360-w1360-h1020" alt="Interior de Pirruken" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>El bar</span>
+                    </div>
+                </div>
+                <div class="gallery__item anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbJqVNXOq_bE7wg0GPpGqRYqtyyQqD5WQ2lCFDGUlj7q33g0ieGzE_7pukZodjS3Xy1WjfWuXIAunGyt-71Tcoyh00e-x9wTxrrl5i6Fza86ngJyCGmahBVn9rXtN_FCmv5L4O=s1360-w1360-h1020" alt="Plato de Pirruken" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>La comida</span>
+                    </div>
+                </div>
+                <div class="gallery__item anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngYkH5D5e8RQw4ohmqgO1ydAxebWW52ZqEWeNJBHtJiwuKQE4UsY4gcWegZGz00ZjSPMnIrbxakb_H1q96xjJE9veselwVZ04XPz5w5A3TACmZy1gsLJbQZDwYi4JxJuEYrpGMumZYKk72=s1360-w1360-h1020" alt="Pirruken de noche" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>La vibra</span>
+                    </div>
+                </div>
+                <div class="gallery__item anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJjOTlnLigSLx0Z9xLg6UnJMh8s5USkeHYJEwgxQGzlTlElBX-A22dfLegGto2OKTQga0DBF0spVr9mLCQht2X6rKglqHBph68hfnefPr7fyslkstXdYMR3snwJvx_U62Z67DC=s1360-w1360-h1020" alt="Detalle de plato" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Los detalles</span>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--wide anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbUvWZTaC89-gih-HzOR_yh15nlpMKXtrq5PtvZgF5YkMr5iaBN_i2N3xX3pQuWn7DJSpogm6DjD9IPc_N7iDs3Zg0roOCPdMp5rpq9R3jPfFtq1NWrJfoG3jDZo1Os72M-z4=s1360-w1360-h1020" alt="Empanadas Pirruken" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Las empanadas</span>
+                    </div>
+                </div>
+                <div class="gallery__item anim-fade-up">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQC_xvM7NvzBN5LuKFK78791JVpBbEeKUT6sEfjFfix6pdW4CRPjC6rsIAWcz72wdYBOyT2m_lvqC1hnn9RM6zynQwV1vEtqbKDqbkl_LiFt6hcVmUababrNhlOojZawQ4LbY=s1360-w1360-h1020" alt="Pirruken ambiente" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>El espacio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ TESTIMONIOS ═══════════════════════ -->
+        <section class="reviews" id="opiniones">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">Opiniones</span>
+                    <h2 class="section-title">Lo que dicen<br>los que vinieron</h2>
+                    <div class="reviews__rating">
+                        <span class="reviews__rating-number">4.2</span>
+                        <div class="reviews__rating-stars">
+                            <span>★</span><span>★</span><span>★</span><span>★</span><span class="star-half">★</span>
+                        </div>
+                        <span class="reviews__rating-count">203 reseñas en Google</span>
+                    </div>
+                </div>
+
+                <div class="reviews__grid">
+                    <div class="reviews__card anim-fade-up">
+                        <div class="reviews__card-top">
+                            <div class="reviews__avatar">MR</div>
+                            <div>
+                                <h5 class="reviews__name">Matías R.</h5>
+                                <span class="reviews__date">hace 3 días</span>
+                            </div>
+                        </div>
+                        <div class="reviews__stars">★★★★★</div>
+                        <p class="reviews__text">"Los mejores completos de Buenos Aires, sin exagerar. La atención es excelente y siempre sonando buena música. ¡Volvemos por las sopaipillas!"</p>
+                    </div>
+                    <div class="reviews__card anim-fade-up" style="animation-delay: 0.1s">
+                        <div class="reviews__card-top">
+                            <div class="reviews__avatar">LP</div>
+                            <div>
+                                <h5 class="reviews__name">Luciana P.</h5>
+                                <span class="reviews__date">hace 1 semana</span>
+                            </div>
+                        </div>
+                        <div class="reviews__stars">★★★★★</div>
+                        <p class="reviews__text">"Pedí para retirar por WhatsApp y todo perfecto, a tiempo y con onda. Me dieron un sticker de regalo. Los completos son riquísimos, los mejores que comí."</p>
+                    </div>
+                    <div class="reviews__card anim-fade-up" style="animation-delay: 0.2s">
+                        <div class="reviews__card-top">
+                            <div class="reviews__avatar">VC</div>
+                            <div>
+                                <h5 class="reviews__name">Valentina C.</h5>
+                                <span class="reviews__date">hace 2 semanas</span>
+                            </div>
+                        </div>
+                        <div class="reviews__stars">★★★★★</div>
+                        <p class="reviews__text">"Pirruken me hace sentir como en casa. Estuve en un cumple y comimos chacarero y compartimos una chorrillana. ¡EXQUISITO! Siempre tienen promos y descuentos."</p>
+                    </div>
+                    <div class="reviews__card anim-fade-up" style="animation-delay: 0.3s">
+                        <div class="reviews__card-top">
+                            <div class="reviews__avatar">FM</div>
+                            <div>
+                                <h5 class="reviews__name">Federico M.</h5>
+                                <span class="reviews__date">hace 1 mes</span>
+                            </div>
+                        </div>
+                        <div class="reviews__stars">★★★★☆</div>
+                        <p class="reviews__text">"El lugar es pequeño pero con mucha onda. La comida excelente, el terremoto super fresco y las empanadas INCREÍBLES. La atención super amable y cercana."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ MOMENTOS ═══════════════════════ -->
+        <section class="moments" id="momentos">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">Para cada momento</span>
+                    <h2 class="section-title">Cuando quieras,<br>te esperamos</h2>
+                </div>
+                <div class="moments__grid">
+                    <div class="moments__card anim-fade-up">
+                        <div class="moments__card-img">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbUvWZTaC89-gih-HzOR_yh15nlpMKXtrq5PtvZgF5YkMr5iaBN_i2N3xX3pQuWn7DJSpogm6DjD9IPc_N7iDs3Zg0roOCPdMp5rpq9R3jPfFtq1NWrJfoG3jDZo1Os72M-z4=s1360-w1360-h1020" alt="Almuerzo en Pirruken" loading="lazy">
+                        </div>
+                        <div class="moments__card-content">
+                            <span class="moments__card-time">Mar a Vie · 12:00 – 15:00</span>
+                            <h4 class="moments__card-title">El almuerzo de medio día</h4>
+                            <p class="moments__card-text">Un completo, unas empanadas y una bebida para aguantar la tarde. Rápido, rico y a precio barrial. Sin reservar, sin esperar.</p>
+                        </div>
+                    </div>
+                    <div class="moments__card anim-fade-up" style="animation-delay: 0.1s">
+                        <div class="moments__card-img">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0AZq1ZJZxkYHcDPmRG3vG6Lq9EQXRAFlxDUrxVTPtfZlgUzglZSfqb-aEBlCfmfBzuA0okoVVj0AXPJYJPYCib2M5GMJ142EBuQppREp4e397bpnBZT30L-598SqnhR1E2rB5kA=s1360-w1360-h1020" alt="Previa en Pirruken" loading="lazy">
+                        </div>
+                        <div class="moments__card-content">
+                            <span class="moments__card-time">Jue a Sáb · 20:00 –闭</span>
+                            <h4 class="moments__card-title">La previa con amigos</h4>
+                            <p class="moments__card-text">La puerta abierta, la música buena, las sopaipillas con pebre y un trago. Sin reserva, sin código de vestimenta, sin vueltas.</p>
+                        </div>
+                    </div>
+                    <div class="moments__card anim-fade-up" style="animation-delay: 0.2s">
+                        <div class="moments__card-img">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngYkH5D5e8RQw4ohmqgO1ydAxebWW52ZqEWeNJBHtJiwuKQE4UsY4gcWegZGz00ZjSPMnIrbxakb_H1q96xjJE9veselwVZ04XPz5w5A3TACmZy1gsLJbQZDwYi4JxJuEYrpGMumZYKk72=s1360-w1360-h1020" alt="Sábado en Pirruken" loading="lazy">
+                        </div>
+                        <div class="moments__card-content">
+                            <span class="moments__card-time">Sáb · 12:00 –闭</span>
+                            <h4 class="moments__card-title">El finde en la vereda</h4>
+                            <p class="moments__card-text">Sol, birra fría y empanadas en la vereda de Guardia Vieja. El plan perfecto para no complicarse y disfrutar lo simple.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ HISTORIA ═══════════════════════ -->
+        <section class="story" id="historia">
+            <div class="container">
+                <div class="story__grid">
+                    <div class="story__content anim-fade-up">
+                        <span class="section-tag">Nuestra historia</span>
+                        <h2 class="section-title">De Chile a Guardia Vieja</h2>
+                        <p class="story__text">Pirruken nació de la nostalgia y las ganas de compartir. Un grupo de chilenos que llegó a Buenos Aires extrañando los sabores de casa — los completos, las sopaipillas, el pebre que acompaña todo — decidió abrir un bar en Almagro donde pudieran sentirse un poco más cerca de Chile.</p>
+                        <p class="story__text">Y que los porteños pudieran descubrir por qué los chilenos hablan tan bien de su comida. Guardia Vieja 3700 es hoy un pedacito de Santiago con acento porteño: un lugar donde la puerta siempre está abierta, la birra siempre está fría, y donde la comida te hace sentir en casa — aunque seas de acá.</p>
+                        <p class="story__text story__text--accent">También vendemos productos de despensa chilena, dulces y chocolates. Porque a veces el sabor de casa se lleva en un paquete.</p>
+                    </div>
+                    <div class="story__team anim-fade-up">
+                        <h3 class="story__team-title">El equipo</h3>
+                        <div class="story__member">
+                            <div class="story__member-avatar">CM</div>
+                            <div>
+                                <h5 class="story__member-name">Camila M.</h5>
+                                <span class="story__member-role">Fundadora & Cocinera</span>
+                            </div>
+                        </div>
+                        <div class="story__member">
+                            <div class="story__member-avatar">TR</div>
+                            <div>
+                                <h5 class="story__member-name">Tomás R.</h5>
+                                <span class="story__member-role">Barman & Encargado de Vereda</span>
+                            </div>
+                        </div>
+                        <div class="story__member">
+                            <div class="story__member-avatar">PC</div>
+                            <div>
+                                <h5 class="story__member-name">El equipo completo</h5>
+                                <span class="story__member-role">La onda que hace la diferencia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ PRENSA ═══════════════════════ -->
+        <section class="press" id="prensa">
+            <div class="container">
+                <div class="section-header anim-fade-up">
+                    <span class="section-tag">Menciones</span>
+                    <h2 class="section-title">Lo que dicen<br>de nosotros</h2>
+                </div>
+                <div class="press__grid">
+                    <div class="press__card anim-fade-up">
+                        <div class="press__quote">"</div>
+                        <p class="press__text">Pirruken es ese lugar que encontrás por casualidad y al que volvés cada semana. Los completos son de los mejores que probamos en Buenos Aires. Simple y directo: volvé a comer.</p>
+                        <span class="press__source">La Clave Food Blog</span>
+                    </div>
+                    <div class="press__card anim-fade-up" style="animation-delay: 0.1s">
+                        <div class="press__quote">"</div>
+                        <p class="press__text">Un bar chileno con identidad propia en Almagro. La vibra es barrial, la comida es genuina y el precio es justo. Exactamente lo que necesitaba el barrio.</p>
+                        <span class="press__source">Porteño Magazine</span>
+                    </div>
+                    <div class="press__card anim-fade-up" style="animation-delay: 0.2s">
+                        <div class="press__quote">"</div>
+                        <p class="press__text">Si todavía no probaste un completo en Pirruken, no sabés lo que te estás perdiendo. Las empanadas de sopaipilla son otra dimensión. La vereda es un golpe de suerte.</p>
+                        <span class="press__source">Guía Tasting Notes</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════ CONTACTO ═══════════════════════ -->
+        <section class="contact" id="contacto">
+            <div class="container">
+                <div class="contact__grid">
+                    <div class="contact__info anim-fade-up">
+                        <span class="section-tag">Contacto</span>
+                        <h2 class="section-title">Escribinos</h2>
+                        <p class="contact__text">¿Querés hacer un pedido, reservar para un grupo o simplemente consultar? Mandanos un mensaje y te respondemos al toque.</p>
+                        <div class="contact__details">
+                            <div class="contact__detail">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C6.13 2 3 5.13 3 9C3 14.25 10 19 10 19C10 19 17 14.25 17 9C17 5.13 13.87 2 10 2Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/></svg>
+                                <span>Guardia Vieja 3700, Almagro, CABA</span>
+                            </div>
+                            <div class="contact__detail">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 4.5C3 3.67 3.67 3 4.5 3H7.5L9 7L7 8.5C7.85 10.15 9.35 11.65 11 12.5L12.5 10.5L16.5 12V15C16.5 15.83 15.83 16.5 15 16.5C8.37 16.5 3 11.13 3 4.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                <a href="tel:+5491156573114">011 15-5657-3114</a>
+                            </div>
+                            <div class="contact__detail">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="3" y="4" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 7L10 12L17 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                                <a href="https://www.instagram.com/pirruken/?hl=es" target="_blank" rel="noopener">@pirruken</a>
+                            </div>
+                        </div>
+                        <div class="contact__hours">
+                            <h4 class="contact__hours-title">Horarios</h4>
+                            <div class="contact__hours-grid">
+                                <span class="contact__hours-day">Lunes</span><span class="contact__hours-time contact__hours-time--closed">Cerrado</span>
+                                <span class="contact__hours-day">Martes</span><span class="contact__hours-time">9:00 – 0:30</span>
+                                <span class="contact__hours-day">Miércoles</span><span class="contact__hours-time">9:00 – 0:30</span>
+                                <span class="contact__hours-day">Jueves</span><span class="contact__hours-time">9:00 – 0:30</span>
+                                <span class="contact__hours-day">Viernes</span><span class="contact__hours-time">9:00 – 1:30</span>
+                                <span class="contact__hours-day">Sábado</span><span class="contact__hours-time">12:00 – 1:30</span>
+                                <span class="contact__hours-day">Domingo</span><span class="contact__hours-time contact__hours-time--closed">Cerrado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact__form-wrap anim-fade-up">
+                        <form class="contact__form" id="contactForm">
+                            <div class="form__group">
+                                <label for="formName" class="form__label">Nombre</label>
+                                <input type="text" id="formName" class="form__input" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="form__group">
+                                <label for="formPhone" class="form__label">Teléfono</label>
+                                <input type="tel" id="formPhone" class="form__input" placeholder="Tu número de WhatsApp" required>
+                            </div>
+                            <div class="form__group">
+                                <label for="formType" class="form__label">¿Qué necesitás?</label>
+                                <select id="formType" class="form__input form__select" required>
+                                    <option value="" disabled selected>Elegí una opción</option>
+                                    <option value="pedido">Hacer un pedido</option>
+                                    <option value="reserva">Reservar para un grupo</option>
+                                    <option value="consulta">Consulta general</option>
+                                    <option value="despensa">Quiero productos chilenos</option>
+                                </select>
+                            </div>
+                            <div class="form__group">
+                                <label for="formMessage" class="form__label">Mensaje</label>
+                                <textarea id="formMessage" class="form__input form__textarea" placeholder="Contanos qué necesitás..." rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--lg btn--full">Enviar por WhatsApp</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#hero" class="footer__logo">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5YN11gQA3hjT8ENLJQQbjDpgxH7KMtztjZrjfIvkMFVzud6Hx3zyrPg&s=10" alt="Pirruken Logo" class="footer__logo-img">
+                        <span class="footer__logo-text">PIRRUKEN</span>
+                    </a>
+                    <p class="footer__tagline">Un pedacito de Chile en el corazón de Almagro. Comida chilena auténtica, ambiente barrial y la mejor onda de Guardia Vieja.</p>
+                </div>
+                <div class="footer__col">
+                    <h5 class="footer__col-title">Visitános</h5>
+                    <p class="footer__col-text">Guardia Vieja 3700<br>C1192 AAH, Almagro<br>Ciudad Autónoma de Buenos Aires<br>Argentina</p>
+                    <a href="https://wa.me/5491156573114?text=Hola!%20Tengo%20una%20consulta" class="btn btn--sm btn--outline" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+                <div class="footer__col">
+                    <h5 class="footer__col-title">Horarios</h5>
+                    <div class="footer__hours">
+                        <span>Lun: Cerrado</span>
+                        <span>Mar – Vie: 9:00 – 0:30</span>
+                        <span>Sáb: 12:00 – 1:30</span>
+                        <span>Dom: Cerrado</span>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h5 class="footer__col-title">Seguinos</h5>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/pirruken/?hl=es" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        </a>
+                        <a href="https://wa.me/5491156573114" class="footer__social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Guardia+Vieja+3700+Almagro+Buenos+Aires&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0; border-radius: 12px;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Pirruken en Google Maps">
+                </iframe>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; 2026 PIRRUKEN. Todos los derechos reservados.</p>
+                <a href="#" class="footer__credit">Guardia Vieja 3700, Almagro</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════ WHATSAPP FLOTANTE ═══════════════════════ -->
+    <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido.%20%C2%BFQu%C3%A9%20tienen%20disponible%3F" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" id="whatsappFloat">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="whatsapp-float__tooltip">Escribinos</span>
+    </a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
