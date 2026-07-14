@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PIRRUKEN - Comida y tragos típicos chilenos en Almagro, Buenos Aires. Completos, empanadas, sopaipillas y más en una esquina bohemia con arte urbano.">
+    <meta name="keywords" content="bar chileno, completos, empanadas, sopaipillas, Almagro, Buenos Aires, comida chilena, barrio bohemio">
+    <title>PIRRUKEN | Comida Chilena en Almagro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/x-icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf5YN11gQA3hjT8ENLJQQbjDpgxH7KMtztjZrjfIvkMFVzud6Hx3zyrPg&s=10">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-text">PIRRUKEN</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#menu">Menú</a>
+                <a href="#diferenciales">Nosotros</a>
+                <a href="#historia">Historia</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20o%20reservar%20en%20Pirrukén" class="cta-header" target="_blank">
+                Pedir Ahora
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <a href="#menu">Menú</a>
+                <a href="#diferenciales">Nosotros</a>
+                <a href="#historia">Historia</a>
+                <a href="#contacto">Contacto</a>
+                <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20o%20reservar%20en%20Pirrukén" class="cta-header mobile-cta" target="_blank">Pedir Ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl65eFVfhj-1IPbGhqGaK_fHAFJPGjpUezXENCsahPGIPiQXD8Rl5jvnSE8fGcmLuCbOcVK1JekP9yFA2onu_M4cYP3gW0zSaUyv9s_90WBaqlnbdZca4hzx1PgPx4WGWdxfRUd=s1360-w1360-h1020" alt="Pirrukén bar en Almagro" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">📍 Almagro, Buenos Aires</div>
+            <h1 class="hero-title">DONDE EL<br><span class="highlight">BARRIO</span><br>TIENE SABOR CHILENO</h1>
+            <p class="hero-subtitle">Completos que enamoran, empanadas que enamoran más. Una esquina bohemia donde la comida típica chilena se encuentra con el arte urbano de Almagro.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Ver Menú</a>
+                <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20reservar%20una%20mesa%20en%20Pirrukén" class="btn btn-secondary" target="_blank">Reservar Mesa</a>
+            </div>
+            <div class="hero-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-text">4.2 <span class="rating-count">(203 reseñas)</span></span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Deslizá para descubrir</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Diferenciales -->
+    <section id="diferenciales" class="diferenciales">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿POR QUÉ <span class="highlight">PIRRUKEN</span>?</h2>
+                <p class="section-subtitle">No somos otro bar más. Somos una esquina con alma chilena en pleno corazón bohemio de Buenos Aires.</p>
+            </div>
+            <div class="diferenciales-grid">
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-title">Auténtica Cocina Chilena</h3>
+                    <p class="diferencial-text">Cada plato lleva recetas tradicionales chilenas, adaptadas con ingredientes frescos del barrio. Los completos que hicieron llorar de felicidad a más de uno.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-title">Atención que se Siente en Casa</h3>
+                    <p class="diferencial-text">Somos cercanos, relajados y nos encanta que te vayas con una sonrisa. Porque Pirrukén no es solo comida, es la sensación de volver a casa.</p>
+                </div>
+                <div class="diferencial-card">
+                    <div class="diferencial-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="diferencial-title">La Vibra del Barrio</h3>
+                    <p class="diferencial-text">Un espacio pequeño pero con mucho corazón, donde la música suena bien, el arte cubre las paredes y siempre hay una promo que te sorprende.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">NUESTRO <span class="highlight">MENÚ</span></h2>
+                <p class="section-subtitle">Platos chilenos que van directo al corazón. Elegí tu favorito o pedí recomendación.</p>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="sandwichs">Sandwichs</button>
+                <button class="menu-tab" data-category="completos">Completos</button>
+                <button class="menu-tab" data-category="empanadas">Empanadas</button>
+                <button class="menu-tab" data-category="compartir">Para Compartir</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Sandwichs -->
+                <div class="menu-item" data-category="sandwichs">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Luco</h3>
+                            <span class="menu-item-price">$18.700</span>
+                        </div>
+                        <p class="menu-item-description">Queso cremoso derretido entre panes calientes. Simplicidad chilena en estado puro.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sandwichs">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sandwich Italiano</h3>
+                            <span class="menu-item-price">$22.500</span>
+                        </div>
+                        <p class="menu-item-description">Tomate fresco, palta cremosa, mayonesa casera y carne jugosa. El clásico que nunca falla.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sandwichs">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sandwich Ranchero</h3>
+                            <span class="menu-item-price">$22.500</span>
+                        </div>
+                        <p class="menu-item-description">Cheddar fundido, cebolla caramelizada, huevo frito y salsa blanca. Para los que van con todo.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sandwichs">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Chacarero</h3>
+                            <span class="menu-item-price">$22.500</span>
+                        </div>
+                        <p class="menu-item-description">Chaucha crocante, tomate, mayonesa y ají. Fresco, vibrante y con carácter.</p>
+                    </div>
+                </div>
+
+                <!-- Completos -->
+                <div class="menu-item" data-category="completos">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Napolitano</h3>
+                            <span class="menu-item-price">$9.000</span>
+                        </div>
+                        <p class="menu-item-description">Tomate, aceitunas y queso gratinado. La versión italiana del completo chileno.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="completos">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Completo</h3>
+                            <span class="menu-item-price">$9.400</span>
+                        </div>
+                        <p class="menu-item-description">Salchicha alemana o falafel, tomate, chucrut, salsa americana y mayonesa. El rey de la esquina.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="completos">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Italiano</h3>
+                            <span class="menu-item-price">$9.600</span>
+                        </div>
+                        <p class="menu-item-description">Salchicha alemana o falafel con tomate, palta y mayonesa. El favorito de la barra.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="completos">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Brasileño</h3>
+                            <span class="menu-item-price">$10.600</span>
+                        </div>
+                        <p class="menu-item-description">Salchicha alemana o falafel con palta, queso y mayonesa. cremoso y contundente.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="completos">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Dinámico</h3>
+                            <span class="menu-item-price">$10.600</span>
+                        </div>
+                        <p class="menu-item-description">El completo completo: tomate, palta, americana, chucrut y mayonesa. Para los hambrientos.</p>
+                    </div>
+                </div>
+
+                <!-- Empanadas -->
+                <div class="menu-item" data-category="empanadas">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Empanada Queso</h3>
+                            <span class="menu-item-price">$5.600</span>
+                        </div>
+                        <p class="menu-item-description">Queso fundido en masa crocante. Ideal para compartir... o no.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="empanadas">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Napolitana</h3>
+                            <span class="menu-item-price">$6.800</span>
+                        </div>
+                        <p class="menu-item-description">Tomate, queso y aceituna. La empanada que todos piden de vuelta.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="empanadas">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Empanada Pino</h3>
+                            <span class="menu-item-price">$8.500</span>
+                        </div>
+                        <p class="menu-item-description">Carne a cuchillo, huevo y aceituna. La receta chilena que conquista Buenos Aires.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="empanadas">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Empanada Mechada</h3>
+                            <span class="menu-item-price">$8.500</span>
+                        </div>
+                        <p class="menu-item-description">Carne desmechada y queso. Sencilla, potente, adictiva.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="empanadas">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Empanada Camarón Queso</h3>
+                            <span class="menu-item-price">$9.600</span>
+                        </div>
+                        <p class="menu-item-description">Camarones frescos y queso fundido. Un lujo accesible.</p>
+                    </div>
+                </div>
+
+                <!-- Para Compartir -->
+                <div class="menu-item" data-category="compartir">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sopaipillas con Pebre</h3>
+                            <span class="menu-item-price">$8.000</span>
+                        </div>
+                        <p class="menu-item-description">Tortas fritas de calabaza (3 unidades) con pebre chileno. Tradición que une.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="compartir">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sopaipillas con Guacamole</h3>
+                            <span class="menu-item-price">$9.600</span>
+                        </div>
+                        <p class="menu-item-description">3 tortas fritas con guacamole cremoso. La fusión perfecta.</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="compartir">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Empanada de Sopaipilla</h3>
+                            <span class="menu-item-price">$10.600</span>
+                        </div>
+                        <p class="menu-item-description">Empanadas rellenas de pebre y queso (3 unidades). No existen en otro lado.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-cta">
+                <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20para%20retirar%20en%20Pirrukén" class="btn btn-primary" target="_blank">Hacé tu Pedido por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Producto Estrella -->
+    <section class="star-product">
+        <div class="star-product-container">
+            <div class="star-product-content">
+                <div class="star-badge">⭐ NUESTRO PLATO ESTRELLA</div>
+                <h2 class="star-title">EL COMPLETO<br><span class="highlight">QUE TE HACE VOLVER</span></h2>
+                <p class="star-description">No es solo un completo. Es una experiencia. Salchicha alemana de verdad, pan vegano que sorprende, y una combinación de ingredientes que hace que la gente viaje desde otros barrios solo para probarlo.</p>
+                <div class="star-features">
+                    <div class="star-feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Salchicha importada o falafel artesanal</span>
+                    </div>
+                    <div class="star-feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Pan vegano crocante por fuera, suave por dentro</span>
+                    </div>
+                    <div class="star-feature">
+                        <span class="feature-icon">✓</span>
+                        <span>Chucrut fermentado en casa</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20pedir%20un%20Completo%20de%20Pirrukén" class="btn btn-primary" target="_blank">Pedí tu Completo</a>
+            </div>
+            <div class="star-product-image">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEAn1Ykaeb18PTrvKdjbTrXC3o6yEEpZZUMIyG1RNVWt96O9Aa01XZ8Y2b7YkzBczkTCPd7KhT6qilpga3fN0MqZZSZOiBxjrpk42vg35CqlCZ12ZBVguj1sXL1W5PB7Bh628g=s1360-w1360-h1020" alt="El Completo estrella de Pirrukén" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">LA <span class="highlight">VIBRA</span></h2>
+                <p class="section-subtitle">Así se vive Pirrukén. Arte, comida y la mejor onda del barrio.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0AZq1ZJZxkYHcDPmRG3vG6Lq9EQXRAFlxDUrxVTPtfZlgUzglZSfqb-aEBlCfmfBzuA0okoVVj0AXPJYJPYCib2M5GMJ142EBuQppREp4e397bpnBZT30L-598SqnhR1E2rB5kA=s1360-w1360-h1020" alt="Fachada de Pirrukén con arte urbano" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Fachada con arte urbano</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngYkH5D5e8RQw4ohmqgO1ydAxebWW52ZqEWeNJBHtJiwuKQE4UsY4gcWegZGz00ZjSPMnIrbxakb_H1q96xjJE9veselwVZ04XPz5w5A3TACmZy1gsLJbQZDwYi4JxJuEYrpGMumZYKk72=s1360-w1360-h1020" alt="Interior de Pirrukén" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Interior acogedor</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbJqVNXOq_bE7wg0GPpGqRYqtyyQqD5WQ2lCFDGUlj7q33g0ieGzE_7pukZodjS3Xy1WjfWuXIAunGyt-71Tcoyh00e-x9wTxrrl5i6Fza86ngJyCGmahBVn9rXtN_FCmv5L4O=s1360-w1360-h1020" alt="Comida chilena en Pirrukén" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Platos que enamoran</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJjOTlnLigSLx0Z9xLg6UnJMh8s5USkeHYJEwgxQGzlTlElBX-A22dfLegGto2OKTQga0DBF0spVr9mLCQht2X6rKglqHBph68hfnefPr7fyslkstXdYMR3snwJvx_U62Z67DC=s1360-w1360-h1020" alt="Detalles de Pirrukén" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>El menú completo</span>
+                    </div>
+                </div>
+                <div class="gallery-item large">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm667hxABukXr-Yc2CO1PayTjO4Z9HvJBWrHjTvcx3hUV6B9Xwbv655W4V8aIBfckDCReipckMb_QzY9wySl_ezYH-jRGlhGeVG653Ta3y2x3y-fQAejL_Ne7BkheS91zJpMe_hJEuYJFhx=s1360-w1360-h1020" alt="Ambiente de Pirrukén" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>La esquina más copada de Almagro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">LO QUE <span class="highlight">DICEN</span></h2>
+                <p class="section-subtitle">No nos creas a nosotros. Creles a ellos.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Los mejores completos de Buenos Aires! La atención es excelente y siempre sonando buena música. Nos la pasamos escuchando Matiah Chinaski. Volveremos por las sopaipas!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MG</div>
+                        <div class="author-info">
+                            <span class="author-name">Martín G.</span>
+                            <span class="author-date">hace 2 semanas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Pirrukén me hace sentir como en casa. La comida es 1000/10. Pedí un chacarero y compartí una chorrillana con mi novio. EXQUISITO! Siempre tienen promos y descuentos en efectivo."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CL</div>
+                        <div class="author-info">
+                            <span class="author-name">Carolina L.</span>
+                            <span class="author-date">hace 1 mes</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★☆</div>
+                    <p class="testimonial-text">"Pedí para retirar por WhatsApp, muy amables, a tiempo la comida y me dieron un sticker. Pedí dos completos y riquísimos, los mejores que comí hasta ahora."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FP</div>
+                        <div class="author-info">
+                            <span class="author-name">Fernando P.</span>
+                            <span class="author-date">hace 3 semanas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"La comida es deliciosa. Siempre mantienen la calidad y el trato es amable y super relajado. Me encanta que tenga esta opción en el barrio. Todo de 10!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">VR</div>
+                        <div class="author-info">
+                            <span class="author-name">Valentina R.</span>
+                            <span class="author-date">hace 1 mes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials-summary">
+                <div class="rating-large">4.2</div>
+                <div class="rating-details">
+                    <span class="rating-stars-large">★★★★☆</span>
+                    <span class="rating-count-large">Basado en 203 reseñas de Google</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Momentos de Uso -->
+    <section class="moments">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿CUÁNDO <span class="highlight">VENÍS</span>?</h2>
+                <p class="section-subtitle">Pirrukén se adapta a tu momento. Siempre con la mejor onda.</p>
+            </div>
+            <div class="moments-grid">
+                <div class="moment-card">
+                    <div class="moment-icon">🌅</div>
+                    <h3 class="moment-title">El Almuerzo Relajado</h3>
+                    <p class="moment-description">Martes a viernes de 9 a 13h. Vení por un completo y una bebida fría. El barrio recién arranca y nosotros también.</p>
+                    <div class="moment-time">9:00 - 13:00</div>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">🌆</div>
+                    <h3 class="moment-title">La Merienda con Amigos</h3>
+                    <p class="moment-description">Tarde de sopaipillas y charla. Lunes a viernes hasta la tarde. Ideal para descontracturar entre mates.</p>
+                    <div class="moment-time">15:00 - 19:00</div>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">🌙</div>
+                    <h3 class="moment-title">La Cena Informal</h3>
+                    <p class="moment-description">Viernes y sábados hasta la madrugada. Empanadas, tragos y la mejor música. La previa o la post de tu noche.</p>
+                    <div class="moment-time">20:00 - 01:30</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historia -->
+    <section id="historia" class="history">
+        <div class="history-container">
+            <div class="history-content">
+                <div class="section-header left">
+                    <h2 class="section-title">NUESTRA <span class="highlight">HISTORIA</span></h2>
+                    <p class="section-subtitle">De una esquina de Almagro al corazón de muchos.</p>
+                </div>
+                <div class="history-text">
+                    <p>Pirrukén nació de una idea simple: traer los sabores chilenos que extrañamos a las calles de Buenos Aires. Lo que empezó como un pequeño local en Guardia Vieja 3700, con mesas de madera y un mural en la pared, se convirtió en una referencia para quienes buscan comida auténtica y atención genuina.</p>
+                    <p>El nombre, la vibra del barrio, el arte urbano que cubre nuestras paredes... todo es parte de una misma historia: la de dos culturas que se encuentran en una esquina y crean algo nuevo. Somos el lugar donde el chacarero y el empanada de pino se sirven con mate y buena música.</p>
+                    <p>No somos perfectos. Somos reales. Y eso es exactamente lo que nos gusta.</p>
+                </div>
+                <div class="team">
+                    <div class="team-member">
+                        <div class="member-avatar">CF</div>
+                        <div class="member-info">
+                            <span class="member-name">Camila Fuentes</span>
+                            <span class="member-role">Fundadora & Cocinera Jefa</span>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">RM</div>
+                        <div class="member-info">
+                            <span class="member-name">Ramiro Mendoza</span>
+                            <span class="member-role">Socio & Bartender</span>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="member-avatar">JL</div>
+                        <div class="member-info">
+                            <span class="member-name">Julieta López</span>
+                            <span class="member-role">Community Manager & Atención</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="history-image">
+                <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQC_xvM7NvzBN5LuKFK78791JVpBbEeKUT6sEfjFfix6pdW4CRPjC6rsIAWcz72wdYBOyT2m_lvqC1hnn9RM6zynQwV1vEtqbKDqbkl_LiFt6hcVmUababrNhlOojZawQ4LbY=s1360-w1360-h1020" alt="El equipo de Pirrukén" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ENCONTRANOS</h2>
+                <p class="section-subtitle">Guardia Vieja 3700, Almagro. La esquina que todos buscan.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Dirección</h3>
+                            <p>Guardia Vieja 3700<br>C1192 AAH, Buenos Aires</p>
+                            <a href="https://maps.google.com/maps?q=Guardia+Vieja+3700+Almagro+Buenos+Aires&output=embed" target="_blank" class="map-link">Ver en mapa</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h3>Horarios</h3>
+                            <p>Lunes: Cerrado<br>Martes a Jueves: 9:00 – 0:30<br>Viernes: 9:00 – 1:30<br>Sábado: 12:00 – 1:30<br>Domingo: Cerrado</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <div class="info-content">
+                            <h3>Contacto</h3>
+                            <p><a href="tel:+5491156573114">011 15-5657-3114</a></p>
+                            <p><a href="https://www.instagram.com/pirruken/?hl=es" target="_blank">@pirruken</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 class="form-title">Hacé tu pedido o reservá</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">WhatsApp</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Tu número">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">¿Qué necesitás?</label>
+                            <select id="message" name="message" required>
+                                <option value="pedido">Hacer un pedido</option>
+                                <option value="reserva">Reservar una mesa</option>
+                                <option value="consulta">Hacer una consulta</option>
+                                <option value="evento">Consultar para evento</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="details">Detalles</label>
+                            <textarea id="details" name="details" placeholder="Contanos qué necesitás..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Enviar por WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://maps.google.com/maps?q=Guardia+Vieja+3700+Almagro+Buenos+Aires&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="footer-logo">PIRRUKEN</span>
+                    <p class="footer-tagline">Donde el barrio tiene sabor chileno.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/pirruken/?hl=es" target="_blank" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <h4>Información</h4>
+                    <ul>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#diferenciales">Nosotros</a></li>
+                        <li><a href="#historia">Historia</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p>Guardia Vieja 3700<br>C1192 AAH, Buenos Aires</p>
+                    <p><a href="tel:+5491156573114">011 15-5657-3114</a></p>
+                    <p><a href="https://www.instagram.com/pirruken/?hl=es" target="_blank">@pirruken</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pirrukén. Todos los derechos reservados.</p>
+                <p class="footer-credit">Diseñado con ❤️ por <a href="https://tuweben3dias.com" target="_blank">tuweben3dias.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5491156573114?text=Hola!%20Quiero%20hacer%20un%20pedido%20en%20Pirrukén" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 24 24" fill="white" width="24" height="24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
