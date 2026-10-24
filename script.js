@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const whatsappUrl = `https://wa.me/5491156573114?text=${encodedMessage}`;
             
             // Open WhatsApp
-            window.open(whatsappUrl, '_blank');
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
             
             // Reset form
             contactForm.reset();
